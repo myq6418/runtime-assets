@@ -1,25 +1,26 @@
-# Vol.1 · 2026.12
+# runtime-assets
 
-Single-file archive of 13 PDF volumes, typeset for A4 reading.
+Offline runtime assets and prebuilt resource bundles for local deployment and evaluation.
 
 ## Contents
-- Format: PDF / A4, book layout — cover, title page, running head, page numbers
-- Volumes: 13
-- Total pages: 3,431
 
-## Package
-| Item | Value |
-| --- | --- |
-| File | `arc-v1.7z` |
-| Size | 13.41 MB (14,063,985 bytes) |
-| Encryption | AES-256, header encrypted (file list hidden) |
-| SHA-256 | `af72d882db3633dcf2fc8432d0c7a813d44a4e85c635b5b906e3632313eb74d2` |
+- Prebuilt resource shards distributed via Releases
+- Split ZIP volumes for reliable transfer
+- SHA-256 checksum manifest included in each release
 
-## How to open
-1. Install 7-Zip (Windows) / Keka (macOS) / p7zip (Linux)
-2. Extract `arc-v1.7z`
-3. Enter the password (supplied out of band)
+## Repository Layout
+
+- `main`: release notes and documentation only
+- Large binary assets are published under **Releases**
+
+## Usage
+
+1. Open the **Releases** page and download all split parts into the same directory.
+2. Extract the first volume using 7-Zip, WinRAR, or Keka.
+3. Verify files against the SHA-256 values listed in the release notes.
+4. Some evaluation bundles require a password obtained from the maintainer.
 
 ## Notes
-- Provided as-is for personal archival use.
-- No password is published in this repository.
+
+- Large files are not committed directly to Git history.
+- This repository contains release metadata and documentation only.
